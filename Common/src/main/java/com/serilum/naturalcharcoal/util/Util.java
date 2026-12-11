@@ -1,6 +1,6 @@
 package com.serilum.naturalcharcoal.util;
 
-import com.natamus.collective.functions.CompareBlockFunctions;
+import com.serilum.collective.functions.CompareBlockFunctions;
 import com.serilum.naturalcharcoal.config.ConfigHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.item.ItemEntity;

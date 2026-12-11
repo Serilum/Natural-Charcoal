@@ -1,6 +1,6 @@
 package com.serilum.naturalcharcoal;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.naturalcharcoal.util.Reference;
 import net.fabricmc.api.ClientModInitializer;
 
